@@ -1,0 +1,21 @@
+
+ 
+
+     .padre {
+    display: inline-table;
+ background-color: rgb(215, 179, 132);
+ justify-content: center;
+ height: 400px;
+ align-items: center;
+ justify-self: normal;
+
+}
+.hijo {
+  background-color: rgb(164, 110, 66);
+  padding: 20px;
+  margin: 30px;
+  border-radius: 1px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  color: rgb(252, 250, 247);
+  text-align: center;
+}
